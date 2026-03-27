@@ -1303,11 +1303,12 @@ mod tests {
                 sequence: i,
                 kind: DynamicTraceEventKind::StorageRead,
                 message: "contract_storage_get".to_string(),
-                call_depth: None,
+                call_depth: 0,
                 caller: None,
                 function: Some("sweep".to_string()),
                 storage_key: Some(format!("user:{}", i % 4)),
                 storage_value: None,
+                address: None,
             });
         }
 
